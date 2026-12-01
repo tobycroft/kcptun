@@ -52,8 +52,8 @@ github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWD
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 github.com/urfave/cli v1.22.17 h1:SYzXoiPfQjHBbkYxbew5prZHS1TOLT3ierW8SYLqtVQ=
 github.com/urfave/cli v1.22.17/go.mod h1:b0ht0aqgH/6pBYzzxURyrM4xXNgsoT/n2ZzwQiEhNVo=
-github.com/xtaci/kcp-go/v5 v5.7.8 h1:RJy5nl1pu4ia/CilGBkGQx/4f0HM9QXogUuuk3KgPqU=
-github.com/xtaci/kcp-go/v5 v5.7.8/go.mod h1:BBaPbqNx7Ncx16+OIj5tIYLf1GW6U2B4uSIOEcO3Cfc=
+github.com/xtaci/kcp-go/v5 v5.7.10 h1:eHwvg2GWOB4pE/P5Q7CYRMOS2bO3xUDz1XJoOUxUz5I=
+github.com/xtaci/kcp-go/v5 v5.7.10/go.mod h1:BBaPbqNx7Ncx16+OIj5tIYLf1GW6U2B4uSIOEcO3Cfc=
 github.com/xtaci/lossyconn v1.1.1 h1:VpQcz358ck3I51bmgmT6d8RO55yDJm4tj60YycbB0ew=
 github.com/xtaci/lossyconn v1.1.1/go.mod h1:HpMP7DB2CyokmAh4lp0EQnnWhmycP/TvwBGzvuie+H0=
 github.com/xtaci/qpp v1.1.25 h1:gwCK0jhokbuFkcQbIXNGzIxejCVn32S6x7matdlCqmg=
