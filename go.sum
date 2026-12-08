@@ -56,8 +56,8 @@ github.com/xtaci/kcp-go/v5 v5.7.11 h1:E1vsD5bHxnTK4ywqS0GZbp2rh6jdZnYHSoZ7ZgPRBs
 github.com/xtaci/kcp-go/v5 v5.7.11/go.mod h1:BBaPbqNx7Ncx16+OIj5tIYLf1GW6U2B4uSIOEcO3Cfc=
 github.com/xtaci/lossyconn v1.1.1 h1:VpQcz358ck3I51bmgmT6d8RO55yDJm4tj60YycbB0ew=
 github.com/xtaci/lossyconn v1.1.1/go.mod h1:HpMP7DB2CyokmAh4lp0EQnnWhmycP/TvwBGzvuie+H0=
-github.com/xtaci/qpp v1.1.25 h1:gwCK0jhokbuFkcQbIXNGzIxejCVn32S6x7matdlCqmg=
-github.com/xtaci/qpp v1.1.25/go.mod h1:DI0dcoZ+qu4ze5C0hkt8grLfTVqBiZ3hXTimGyg5TTI=
+github.com/xtaci/qpp v1.1.26 h1:ne7X0VoSh/o+zFop5rmGqJFY6wm+ON7VQEW2rIDjhH4=
+github.com/xtaci/qpp v1.1.26/go.mod h1:DI0dcoZ+qu4ze5C0hkt8grLfTVqBiZ3hXTimGyg5TTI=
 github.com/xtaci/smux v1.5.62 h1:RcrLeqTqsrQC6WUGTM2+/5SEurw5Dbq5pA6OcvRC1KM=
 github.com/xtaci/smux v1.5.62/go.mod h1:GuWFG2+NPLwbD/RE0cximAvK/W7uG5LImrSyOtzLE1w=
 github.com/xtaci/tcpraw v1.2.32 h1:wdJxd+9IaxGSaPK6luCLIdCkW/8TUQ6Vm872Ctq9L18=
