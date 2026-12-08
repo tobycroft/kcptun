@@ -9,7 +9,7 @@ require (
 	github.com/xtaci/qpp v1.1.26
 	github.com/xtaci/smux v1.5.62
 	github.com/xtaci/tcpraw v1.2.32
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 )
 
 require (
