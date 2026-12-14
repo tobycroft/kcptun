@@ -5,7 +5,7 @@ require (
 	github.com/golang/snappy v1.0.0
 	github.com/pkg/errors v0.9.1
 	github.com/urfave/cli v1.22.17
-	github.com/xtaci/kcp-go/v5 v5.7.11
+	github.com/xtaci/kcp-go/v5 v5.7.12
 	github.com/xtaci/qpp v1.1.26
 	github.com/xtaci/smux v1.5.63
 	github.com/xtaci/tcpraw v1.2.32
@@ -15,7 +15,7 @@ require (
 require (
 	github.com/coreos/go-iptables v0.8.0 // indirect
 	github.com/cpuguy83/go-md2man/v2 v2.0.7 // indirect
-	github.com/emmansun/gmsm v0.45.3 // indirect
+	github.com/emmansun/gmsm v0.45.5 // indirect
 	github.com/google/gopacket v1.1.19 // indirect
 	github.com/juju/ratelimit v1.0.2 // indirect
 	github.com/klauspost/cpuid/v2 v2.4.2 // indirect
@@ -26,7 +26,7 @@ require (
 	github.com/pion/transport/v5 v5.1.6 // indirect
 	github.com/puzpuzpuz/xsync/v4 v4.5.1 // indirect
 	github.com/russross/blackfriday/v2 v2.1.0 // indirect
-	github.com/xtaci/xlib-go v1.0.0 // indirect
+	github.com/xtaci/xlib-go v1.0.6 // indirect
 	golang.org/x/net v0.63.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 )
