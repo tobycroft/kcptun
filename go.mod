@@ -5,7 +5,7 @@ require (
 	github.com/golang/snappy v1.0.0
 	github.com/pkg/errors v0.9.1
 	github.com/urfave/cli v1.22.17
-	github.com/xtaci/kcp-go/v5 v5.7.13
+	github.com/xtaci/kcp-go/v5 v5.7.14
 	github.com/xtaci/qpp v1.1.26
 	github.com/xtaci/smux v1.5.63
 	github.com/xtaci/tcpraw v1.2.32
