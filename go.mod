@@ -7,7 +7,7 @@ require (
 	github.com/urfave/cli v1.22.17
 	github.com/xtaci/kcp-go/v5 v5.7.14
 	github.com/xtaci/qpp v1.1.26
-	github.com/xtaci/smux v1.5.63
+	github.com/xtaci/smux v1.5.64
 	github.com/xtaci/tcpraw v1.2.32
 	golang.org/x/crypto v0.62.0
 )
@@ -26,7 +26,7 @@ require (
 	github.com/pion/transport/v5 v5.1.7 // indirect
 	github.com/puzpuzpuz/xsync/v4 v4.5.2 // indirect
 	github.com/russross/blackfriday/v2 v2.1.0 // indirect
-	github.com/xtaci/xlib-go v1.0.9 // indirect
+	github.com/xtaci/xlib-go v1.0.10-0.20261224205032-a2d9abc2c24c // indirect
 	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 )
